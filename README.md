@@ -4,7 +4,9 @@ A day planner in a single file. Open `index.html` in a browser; there is nothing
 
 - Type your day in one sentence (`call Mike at 6:30, gym at 8, send proposal`) and it becomes timed tasks
 - Water in litres, habits with streaks, yearly goals, a focus timer and a journal
-- Week view as a list, by the hour or by month
+- Repeating tasks (`gym every Monday at 8`, `pay rent on the 1st of every month`, `swim every Tue and Thu until June`); skip one day or stop them
+- Unfinished tasks come back the next day, to move, reschedule or delete
+- Week view as a list, by the hour or by month, and a review of the week with three things for the next one
 
 Everything you enter is saved in your own browser. Use Settings > Copy backup to move it to another one.
 
